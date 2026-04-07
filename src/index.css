@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Times New Roman", Times, serif;
+  --color-boho-cream: #FDFBF7;
+  --color-boho-stone: #E5E1DA;
+  --color-boho-earth: #4A3F35;
+}
+
+@layer base {
+  body {
+    background-color: #FDFBF7; /* Force cream background */
+    color: #4A3F35;
+    font-family: "Times New Roman", Times, serif;
+    margin: 0;
+    min-height: 100vh;
+  }
+}
